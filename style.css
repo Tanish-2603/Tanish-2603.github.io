@@ -95,6 +95,12 @@ a.buy:hover { filter: brightness(0.92); }
 
 .page { max-width: var(--max); }
 .page h1 { font-size: clamp(1.6rem, 3.6vw, 2.1rem); letter-spacing: -0.02em; margin: 0 0 12px; }
+.page ul { padding-left: 22px; }
+
+.author-box { max-width: var(--max); margin: 2rem 0 0; border: 1px solid var(--line); background: #fff; border-radius: 12px; padding: 14px 16px; font-size: 0.93rem; }
+.author-box p { margin: 0 0 8px; }
+.author-box .author-name { font-size: 1rem; margin-bottom: 6px; }
+.author-box .author-links { margin: 0; font-size: 0.88rem; }
 
 .site-footer { border-top: 1px solid var(--line); background: #fff; padding: 24px 0 32px; font-size: 0.85rem; color: var(--muted); }
 .site-footer p { margin: 0 0 8px; }
